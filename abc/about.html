@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Layout 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href='https://cdn.boxicons.com/3.0.5/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+   <!-- ===================== NAVBAR ===================== -->
+<nav class="navbar navbar-expand-lg navbar-dark fs-4" style="background:#f1be00; position:sticky; top:0; z-index:999;">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="#">LUXE</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+<!-- 🔍 SEARCH BAR -->
+      <form class="d-flex ms-lg-3 my-2 my-lg-0 w-10" role="search">
+        <div class="input-group">
+          <input class="form-control" type="search" placeholder="Search your bags">
+          <button class="btn btn-light" type="submit">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </form>
+      <!-- Center Menu -->
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center  gap-5">
+        <li class="nav-item"><a class="nav-link " href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="product.html">Our Product</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <!-- Right Icons -->
+      <div class="d-flex gap-3">
+
+        <!-- Login -->
+        <button class="btn" data-bs-toggle="modal" data-bs-target="#loginModal">
+           <i class='bxr  bxs-user fs-4' style='color:#ffffff'></i> 
+        </button>
+
+        <!-- Cart -->
+        <button class="btn" data-bs-toggle="modal" data-bs-target="#cartModal">
+           <i class='bxr  bxs-cart-plus fs-3' style='color:#ffffff'></i> 
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+
+
+
+<!-- ===================== LOGIN POPUP (Image 0) ===================== -->
+<div class="modal fade" id="loginModal">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-4">
+
+      <div class="d-flex justify-content-between">
+        <h4 class="fw-bold">Sign in</h4>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <input class="form-control mt-3" type="text" placeholder="Full Name">
+      <input class="form-control mt-3" type="email" placeholder="Email">
+
+      <div class="form-check mt-2">
+        <input type="checkbox" class="form-check-input">
+        <label class="form-check-label">I understood the <a href="#">terms & policy</a></label>
+      </div>
+
+      <button class="btn btn-secondary w-100 mt-3" data-bs-dismiss="modal"
+              data-bs-toggle="modal" data-bs-target="#cartModal">Create Account</button>
+
+      <div class="text-center my-2">or</div>
+
+      <button class="btn btn-light border w-100">
+        <img src="https://www.vectorlogo.zone/logos/google/google-icon.svg" width="20"> Sign in with Google
+      </button>
+
+      <p class="text-center mt-3">Already have an account?
+        <a href="#" class="text-danger">Log in</a>
+      </p>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- ===================== CART PAGE (Image 1) ===================== -->
+<div class="modal fade" id="cartModal">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content p-3">
+
+      <div class="d-flex justify-content-between">
+        <h5 class="fw-bold">Your Shopping Cart</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Example Items (just simple Bootstrap structure) -->
+      <div class="d-flex border-bottom py-2">
+        <img src="/mnt/data/image1.png" width="60">
+        <div class="ms-3 flex-grow-1">
+          <p class="fw-bold mb-1">Blue Leather Bag</p>
+          <p>$960.00</p>
+        </div>
+      </div>
+
+      <div class="border-top mt-3 pt-2 d-flex justify-content-between">
+        <h5>Total</h5>
+        <h5>$3,499</h5>
+      </div>
+
+      <button class="btn btn-secondary w-100 mt-3"
+              data-bs-dismiss="modal"
+              data-bs-toggle="modal"
+              data-bs-target="#page2Modal">
+        Proceed to Checkout
+      </button>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- ===================== PAGE 2 (Image 2) ===================== -->
+<div class="modal fade" id="page2Modal">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content p-4">
+
+      <div class="d-flex justify-content-between">
+        <h5 class="fw-bold">Order Summary</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <input class="form-control mt-3" placeholder="Gift Card / Discount Code">
+      <button class="btn btn-secondary mt-2">Apply</button>
+
+      <h5 class="mt-4 fw-bold">Contact Details</h5>
+
+      <div class="row">
+        <div class="col"><input class="form-control mt-2" placeholder="First Name"></div>
+        <div class="col"><input class="form-control mt-2" placeholder="Last Name"></div>
+      </div>
+      <input class="form-control mt-2" placeholder="Email">
+      <input class="form-control mt-2" placeholder="Phone Number">
+
+      <button class="btn btn-secondary w-100 mt-4"
+              data-bs-dismiss="modal"
+              data-bs-toggle="modal"
+              data-bs-target="#page3Modal">
+        Continue →
+      </button>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- ===================== PAGE 3 (Image 3) ===================== -->
+<div class="modal fade" id="page3Modal">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content p-4">
+
+      <div class="d-flex justify-content-between">
+        <h5 class="fw-bold">Payment</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <p class="mt-3">This is Page 3 (Final Step)</p>
+
+      <button class="btn btn-dark w-100 mt-3">Finish Order</button>
+
+    </div>
+  </div>
+</div>
+
+<section class="py-5" style="background-color: #fff8ef;">
+    <div class="container py-5">
+        <div class="row align-items-center">
+
+          
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <h1 class="fw-bold display-4">Clean And Elegant<br>Handbags Cherishing<br>Designs !</h1>
+                <p class="mt-3 fs-5">Discover our curated collection of handcrafted luxury handbags, where Italian craftsmanship meets contemporary design.</p>
+
+                <p class="fs-5 fw-semibold mt-4">Sale Up to 20% Off</p>
+
+                <a href="shop.html" class="btn btn-warning btn-lg px-4">Shop now →</a>
+            </div>
+
+            <div class="col-lg-6 text-center">
+                <img src="../images/pic23.jpg" class="img-fluid" alt="Handbags" />
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+<div class="container py-5">
+  <div class="row g-0 text-center text-md-start">
+
+    <div class="col-md-4 d-flex flex-column px-4 border-end">
+      <h5 class="fw-bold">Strong Material</h5>
+      <p class="text-muted small mb-0">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+    </div>
+
+    <div class="col-md-4 d-flex flex-column px-4 border-end">
+      <h5 class="fw-bold">Absolute Modern</h5>
+      <p class="text-muted small mb-0">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+    </div>
+
+    <div class="col-md-4 d-flex flex-column px-4">
+      <h5 class="fw-bold">Wind Proof Material</h5>
+      <p class="text-muted small mb-0">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row align-items-center">
+
+   
+    <div class="col-md-6 text-center mb-4 mb-md-0">
+      <img src="../images/pic5.webp" class="img-fluid rounded" alt="About Us Image" />
+    </div>
+
+   
+    <div class="col-md-6">
+      <h3 class="fw-bold text-center text-md-start mb-3"><u>About Us</u></h3>
+
+      <p class="text-muted">
+        She started with an out-of-home business but with her resilience to achieve more; Baggit became an industry leader.
+      </p>
+
+   
+      <div class="collapse" id="moreContent">
+        <p class="text-muted">
+          With a strong belief in Quality Bags for Quality People, she built this niche showcasing her designs of quirky non-leather handbags. Her zeal to inspire is reflected in her book Bag It All, where she shared her journey from the Art of Failing to Doing Business with Love.
+        </p>
+        <p class="text-muted">
+          She started with an out-of-home business but with her resilience to achieve more; Baggit became an industry leader.
+        </p>
+      </div>
+
+      <div class="text-center text-md-start mt-3">
+        <button class="btn btn-dark px-4" data-bs-toggle="collapse" data-bs-target="#moreContent" aria-expanded="false" onclick="this.textContent = this.textContent === 'View More' ? 'View Less' : 'View More'">View More</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<section class="container py-5 text-center">
+  <h3 class="fw-bold mb-5"><u>Testimonials</u></h3>
+
+  <div class="row g-4 justify-content-center">
+
+    <div class="col-md-4">
+      <div class="p-4 shadow-sm rounded">
+        <div class="d-flex align-items-center mb-3">
+          <img src="../images/pic11.jpg" class="rounded-circle me-3" width="50" height="50" />
+          <div>
+            <h6 class="fw-bold mb-0">Shruthi Meharaj</h6>
+            <span class="text-warning">★★★★★</span>
+          </div>
+        </div>
+        <p class="text-muted small mb-0">
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="p-4 shadow-sm rounded">
+        <div class="d-flex align-items-center mb-3">
+          <img src="../images/pic12.jpeg" class="rounded-circle me-3" width="50" height="50" />
+          <div>
+            <h6 class="fw-bold mb-0">Leena Mathan</h6>
+            <span class="text-warning">★★★★★</span>
+          </div>
+        </div>
+        <p class="text-muted small mb-0">
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="p-4 shadow-sm rounded">
+        <div class="d-flex align-items-center mb-3">
+          <img src="../images/pic14.jpg" class="rounded-circle me-3" width="50" height="50" />
+          <div>
+            <h6 class="fw-bold mb-0">Nilam Agarwal</h6>
+            <span class="text-warning">★★★★★</span>
+          </div>
+        </div>
+        <p class="text-muted small mb-0">
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="container py-5">
+  <div class="row align-items-center shadow-sm rounded overflow-hidden">
+
+    <div class="col-md-6 p-0">
+      <img src="../images/pic24.jpeg" class="img-fluid" alt="Bags Image" />
+    </div>
+
+    <div class="col-md-6 p-5 text-center text-md-start">
+      <h4 class="fw-bold mb-3">Get special offers,<br />Subscribing to our Bags</h4>
+
+      <div class="input-group mt-3">
+        <input type="email" class="form-control" placeholder="Enter your email" />
+        <button class="btn btn-warning fw-bold">Subscribe</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<footer class="py-5" style="background:#1a120b; color:white;">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+        <h3 class="fw-bold text-warning">LUXE</h3>
+        <p class="small mt-3">
+          Discover our curated collection of handcrafted luxury handbags, where Italian craftsmanship meets contemporary design.
+        </p>
+
+        <div class="d-flex gap-3 mt-4">
+          <a href="#" class="btn btn-outline-light rounded-circle p-2"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="btn btn-outline-light rounded-circle p-2"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="btn btn-outline-light rounded-circle p-2"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="btn btn-outline-light rounded-circle p-2"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">About us</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Shop</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Our Product</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Contact us</a></li>
+        </ul>
+      </div>
+
+ 
+      <div class="col-md-4 mb-4">
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Support</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Knowledge base</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Live chat</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Jobs</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Our team</a></li>
+          <li class="mb-2"><a href="#" class="text-decoration-none text-light">Leadership</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary" />
+
+    <div class="d-flex justify-content-between small">
+      <p class="mb-0">© 2024 by Luxe. All rights reserved.</p>
+      <div class="d-flex gap-4">
+        <a href="#" class="text-decoration-none text-light">Terms & Conditions</a>
+        <a href="#" class="text-decoration-none text-light">Privacy Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
